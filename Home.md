@@ -44,6 +44,11 @@ Las lecturas están divididas por semana pero podes seguirlas a tu ritmo.
 
   [Actividad](https://github.com/emanueltimlopez/developer-resourses/wiki/15---Actividad---Librerias-y-frameworks)
 
+  Integración:
+
+  Parte 1: https://www.youtube.com/watch?v=M--KLvy6ONo
+  Parte 2: https://www.youtube.com/watch?v=b-i1bHXlZLU
+
   Semana 6:
 
   [Javascript](https://github.com/emanueltimlopez/developer-resourses/wiki/16---Javascript)
