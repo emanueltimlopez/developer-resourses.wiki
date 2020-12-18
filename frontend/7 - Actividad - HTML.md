@@ -1,4 +1,4 @@
-# Semana 2 - Actividad - HTML
+# Actividad - HTML
 
 Espero que durante la semana hayas podido visitar tus webs favoritas y ver el código fuente. Gran parte del tiempo de un programador se usa leyendo código.
 

@@ -1,4 +1,4 @@
-# Semana 4 - Maquetación 
+# Maquetación
 
 En esta semana seguímos con Desarrollo Web, espero que __te vayas sintiendo cómodo con lo que ves y practicás de HTML__, porque va a ser la base para lo que sigue.
 

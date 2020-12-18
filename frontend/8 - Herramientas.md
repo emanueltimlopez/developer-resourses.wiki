@@ -1,5 +1,3 @@
-# Herramientas - Semana 3
-
 Espero que hayas podido avanzar con la actividad de HTML de la semana pasada, si no pudiste, no te preocupes que vamos a seguir trabajando sobre el mismo tema esta semana.
 
 ### Herramientas

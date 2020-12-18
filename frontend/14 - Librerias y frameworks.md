@@ -1,4 +1,4 @@
-# Librerías y frameworks - Semana 5
+# Librerías y frameworks
 
 Muy contento por lo que están pudiendo lograr en este tiempo, viendo las actividades entregadas podemos continuar avanzando. Si todavía no pudiste realizar la actividad de HTML y CSS te animo a que puedas tomarte un tiempo para practicar, unos __15 minutos o 30 minutos por día__, para que puedas seguir creciendo consistentemente.
 

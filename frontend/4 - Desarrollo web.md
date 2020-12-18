@@ -1,5 +1,3 @@
-# Semana 2
-
 Durante la semana pasada estuvimos viendo e investigando sobre el uso de herramientas No Code. Seguramente te diste cuenta que proveen muchas funcionalidades y hacen el trabajo mucho más fácil. Pero luego de un uso intensivo o complejo empezamos a ver sus limitaciones.
 
 Si no pudiste hacer la actividad no te preocupes, y si la hiciste te animo a que sigas investigando porque vas a ver que las próximas lecturas siguen el hilo de desarrollo web y te va a ayudar a entender diferentes conceptos.

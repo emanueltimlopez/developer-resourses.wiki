@@ -6,47 +6,47 @@ Las lecturas están divididas por semana pero podes seguirlas a tu ritmo.
 
   Semana 1:
 
-  [Introducción](https://github.com/emanueltimlopez/developer-resourses.wiki/blob/master/frontend%2F1%20-%20Introduccion.md)
+  [Introducción](https://github.com/emanueltimlopez/developer-resourses/wiki/1---Introduccion)
 
-  [No Code](https://github.com/emanueltimlopez/developer-resourses.wiki/blob/master/frontend%2F2%20-%20No%20Code.md)
+  [No Code](https://github.com/emanueltimlopez/developer-resourses/wiki/2---No-Code)
 
-  [Actividad](https://github.com/emanueltimlopez/developer-resourses.wiki/blob/master/frontend%2F3%20-%20Actividad%20-%20No%20Code.md)
+  [Actividad](https://github.com/emanueltimlopez/developer-resourses/wiki/3---Actividad---No-Code)
 
   Semana 2:
 
-  [Desarrollo web](https://github.com/emanueltimlopez/developer-resourses.wiki/blob/master/frontend%2F4%20-%20Desarrollo%20web.md)
+  [Desarrollo web](https://github.com/emanueltimlopez/developer-resourses/wiki/4---Desarrollo-web)
 
-  [La web](https://github.com/emanueltimlopez/developer-resourses.wiki/blob/master/frontend%2F5%20-%20La%20web.md)
+  [La web](https://github.com/emanueltimlopez/developer-resourses/wiki/5---La-web)
 
-  [HTML](https://github.com/emanueltimlopez/developer-resourses.wiki/blob/master/frontend%2F6%20-%20HTML.md)
+  [HTML](https://github.com/emanueltimlopez/developer-resourses/wiki/6---HTML)
 
-  [Actividad](https://github.com/emanueltimlopez/developer-resourses.wiki/blob/master/frontend%2F7%20-%20Actividad%20-%20HTML.md)
+  [Actividad](https://github.com/emanueltimlopez/developer-resourses/wiki/7---Actividad---HTML)
 
   Semana 3:
 
-  [Herramientas](https://github.com/emanueltimlopez/developer-resourses.wiki/blob/master/frontend%2F8%20-%20Herramientas.md)
+  [Herramientas](https://github.com/emanueltimlopez/developer-resourses/wiki/8---Herramientas)
 
-  [La importancia del HTML](https://github.com/emanueltimlopez/developer-resourses.wiki/blob/master/frontend%2F9%20-%20La%20importancia%20del%20HTML.md)
+  [La importancia del HTML](https://github.com/emanueltimlopez/developer-resourses/wiki/9---La-importancia-del-HTML)
 
   Semana 4:
 
-  [Maquetación](https://github.com/emanueltimlopez/developer-resourses.wiki/blob/master/frontend%2F10%20-%20Maquetacion.md)
+  [Maquetación](https://github.com/emanueltimlopez/developer-resourses/wiki/10---Maquetacion)
 
-  [CSS](https://github.com/emanueltimlopez/developer-resourses.wiki/blob/master/frontend%2F11%20-%20CSS.md)
+  [CSS](https://github.com/emanueltimlopez/developer-resourses/wiki/11---CSS)
 
-  [Documentación](https://github.com/emanueltimlopez/developer-resourses.wiki/blob/master/frontend%2F12%20-%20Documentacion.md)
+  [Documentación](https://github.com/emanueltimlopez/developer-resourses/wiki/12---Documentacion)
 
-  [Actividad](https://github.com/emanueltimlopez/developer-resourses.wiki/blob/master/frontend%2F13%20-%20Actividad%20-%20CSS.md)
+  [Actividad](https://github.com/emanueltimlopez/developer-resourses/wiki/13---Actividad---CSS)
 
   Semana 5:
 
-  [Librerias y frameworks](https://github.com/emanueltimlopez/developer-resourses.wiki/blob/master/frontend%2F14%20-%20Librerias%20y%20frameworks.md)
+  [Librerias y frameworks](https://github.com/emanueltimlopez/developer-resourses/wiki/14---Librerias-y-frameworks)
 
-  [Actividad](https://github.com/emanueltimlopez/developer-resourses.wiki/blob/master/frontend%2F15%20-%20Actividad%20-%20Librerias%20y%20frameworks.md)
+  [Actividad](https://github.com/emanueltimlopez/developer-resourses/wiki/15---Actividad---Librerias-y-frameworks)
 
   Semana 6:
 
-  [Javascript](https://github.com/emanueltimlopez/developer-resourses.wiki/blob/master/frontend%2F16%20-%20Javascript.md)
+  [Javascript](https://github.com/emanueltimlopez/developer-resourses/wiki/16---Javascript)
 
 ---
 ## Backend

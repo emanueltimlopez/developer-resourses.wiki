@@ -1,4 +1,4 @@
-# Javascript - Semana 6
+# Javascript
 
 Javascript es la funcionalidad de la web, pero no se limita solo a ser ejecutado por un navegador web, sino que puede ser usado para mucho más, desde aplicaciones móviles hasta videojuegos (o inclusive [cohetes](https://os-system.com/blog/javascript-in-space-spacex-devs-have-shared-crewdragons-tech-stack/)). 
 

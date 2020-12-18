@@ -1,4 +1,4 @@
-# Actividad - No Code - Semana 1
+# Actividad - No Code
 
 Antes de presentarte la actividad me gustaría que me __compartas__ qué te pareció el primer tema, si tuviste alguna dificultad, si te gusto, o cualquier comentario que tengas.
 
