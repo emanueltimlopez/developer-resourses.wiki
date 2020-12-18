@@ -6,48 +6,27 @@ Las lecturas están divididas por semana pero podes seguirlas a tu ritmo.
 
   Semana 1:
 
-  [Introducción](https://github.com/emanueltimlopez/developer-resourses/wiki/1---Introduccion)
-
-  [No Code](https://github.com/emanueltimlopez/developer-resourses/wiki/2---No-Code)
-
-  [Actividad](https://github.com/emanueltimlopez/developer-resourses/wiki/3---Actividad---No-Code)
+  [Introducción](https://github.com/emanueltimlopez/developer-resourses/wiki/1---Introduccion) -- [No Code](https://github.com/emanueltimlopez/developer-resourses/wiki/2---No-Code) -- [Actividad](https://github.com/emanueltimlopez/developer-resourses/wiki/3---Actividad---No-Code)
 
   Semana 2:
 
-  [Desarrollo web](https://github.com/emanueltimlopez/developer-resourses/wiki/4---Desarrollo-web)
-
-  [La web](https://github.com/emanueltimlopez/developer-resourses/wiki/5---La-web)
-
-  [HTML](https://github.com/emanueltimlopez/developer-resourses/wiki/6---HTML)
-
-  [Actividad](https://github.com/emanueltimlopez/developer-resourses/wiki/7---Actividad---HTML)
+  [Desarrollo web](https://github.com/emanueltimlopez/developer-resourses/wiki/4---Desarrollo-web) -- [La web](https://github.com/emanueltimlopez/developer-resourses/wiki/5---La-web) -- [HTML](https://github.com/emanueltimlopez/developer-resourses/wiki/6---HTML) -- [Actividad](https://github.com/emanueltimlopez/developer-resourses/wiki/7---Actividad---HTML)
 
   Semana 3:
 
-  [Herramientas](https://github.com/emanueltimlopez/developer-resourses/wiki/8---Herramientas)
-
-  [La importancia del HTML](https://github.com/emanueltimlopez/developer-resourses/wiki/9---La-importancia-del-HTML)
+  [Herramientas](https://github.com/emanueltimlopez/developer-resourses/wiki/8---Herramientas) -- [La importancia del HTML](https://github.com/emanueltimlopez/developer-resourses/wiki/9---La-importancia-del-HTML)
 
   Semana 4:
 
-  [Maquetación](https://github.com/emanueltimlopez/developer-resourses/wiki/10---Maquetacion)
-
-  [CSS](https://github.com/emanueltimlopez/developer-resourses/wiki/11---CSS)
-
-  [Documentación](https://github.com/emanueltimlopez/developer-resourses/wiki/12---Documentacion)
-
-  [Actividad](https://github.com/emanueltimlopez/developer-resourses/wiki/13---Actividad---CSS)
+  [Maquetación](https://github.com/emanueltimlopez/developer-resourses/wiki/10---Maquetacion) -- [CSS](https://github.com/emanueltimlopez/developer-resourses/wiki/11---CSS) -- [Documentación](https://github.com/emanueltimlopez/developer-resourses/wiki/12---Documentacion) -- [Actividad](https://github.com/emanueltimlopez/developer-resourses/wiki/13---Actividad---CSS)
 
   Semana 5:
 
-  [Librerias y frameworks](https://github.com/emanueltimlopez/developer-resourses/wiki/14---Librerias-y-frameworks)
-
-  [Actividad](https://github.com/emanueltimlopez/developer-resourses/wiki/15---Actividad---Librerias-y-frameworks)
+  [Librerias y frameworks](https://github.com/emanueltimlopez/developer-resourses/wiki/14---Librerias-y-frameworks) -- [Actividad](https://github.com/emanueltimlopez/developer-resourses/wiki/15---Actividad---Librerias-y-frameworks)
 
   Integración:
 
-  Parte 1: https://www.youtube.com/watch?v=M--KLvy6ONo
-  Parte 2: https://www.youtube.com/watch?v=b-i1bHXlZLU
+  Parte 1: https://www.youtube.com/watch?v=M--KLvy6ONo -- Parte 2: https://www.youtube.com/watch?v=b-i1bHXlZLU
 
   Semana 6:
 
