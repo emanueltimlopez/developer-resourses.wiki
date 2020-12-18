@@ -20,6 +20,10 @@ Las lecturas están divididas por semana pero podés seguirlas a tu ritmo.
 
   [Maquetación](https://github.com/emanueltimlopez/developer-resourses/wiki/10---Maquetacion) -- [CSS](https://github.com/emanueltimlopez/developer-resourses/wiki/11---CSS) -- [Documentación](https://github.com/emanueltimlopez/developer-resourses/wiki/12---Documentacion) -- [Actividad](https://github.com/emanueltimlopez/developer-resourses/wiki/13---Actividad---CSS)
 
+  Anexo:
+
+  SEO [TODO] -- Accesibilidad [TODO]
+
   Semana 5:
 
   [Librerias y frameworks](https://github.com/emanueltimlopez/developer-resourses/wiki/14---Librerias-y-frameworks) -- [Actividad](https://github.com/emanueltimlopez/developer-resourses/wiki/15---Actividad---Librerias-y-frameworks)
@@ -30,7 +34,7 @@ Las lecturas están divididas por semana pero podés seguirlas a tu ritmo.
 
   Semana 6:
 
-  [Javascript](https://github.com/emanueltimlopez/developer-resourses/wiki/16---Javascript)
+  [Javascript](https://github.com/emanueltimlopez/developer-resourses/wiki/16---Javascript) --Funciones [TODO]
 
 ---
 ## Backend
