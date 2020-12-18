@@ -1,6 +1,6 @@
 Bienvenido a este __Bootcamp__ donde vas a encontrar diferentes lecturas y recursos que te van a ayudar a tener una idea general de lo que es el desarrollo web. Lo importante es que sigas las lecturas y las utilices como ___disparador para investigar___ y expandir tus conocimientos.
 
-Las lecturas están divididas por semana pero podes seguirlas a tu ritmo.
+Las lecturas están divididas por semana pero podés seguirlas a tu ritmo.
 
 ## Frontend
 
