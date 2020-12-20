@@ -1,6 +1,6 @@
 # Javascript
 
-Javascript es la funcionalidad de la web, pero no se limita solo a ser ejecutado por un navegador web, sino que puede ser usado para mucho más, desde aplicaciones móviles hasta videojuegos (o inclusive [cohetes](https://os-system.com/blog/javascript-in-space-spacex-devs-have-shared-crewdragons-tech-stack/)). 
+Javascript es la funcionalidad de la web, pero no se limita solo a ser ejecutado por un navegador web, sino que puede ser usado para mucho más, desde aplicaciones móviles hasta videojuegos (o inclusive [cohetes](https://os-system.com/blog/javascript-in-space-spacex-devs-have-shared-crewdragons-tech-stack/)).
 
 El uso más común que vamos a encontrar de este lenguaje es el de dar interacción y funcionalidad al HTML, se puede mover un elemento, leer valores de un formulario, cambiar estilos, hacer calculos, ejecutar acciones mediante un botón, etc.
 
@@ -8,29 +8,35 @@ Vamos a empezar viendo cómo ejecutar código de la forma más sencilla.
 
 #### Hello World
 
-Así como el CSS se coloca en el HTML con la etiqueta ___<style>___ el Javascript hace uso de la etiqueta ___<script>___. Por lo que si añadimos lo siguiente dentro del ___body___ de nuestro HTML:
+Así como el CSS se coloca en el HTML con la etiqueta ___```<style>```___, Javascript hace uso de la etiqueta ___```<script>```___. Por lo que si añadimos lo siguiente dentro del ___body___ de nuestro HTML:
 
-    <script>
-        console.log('Hello World')
-    </script>
+```html
+<script>
+    console.log('Hello World')
+</script>
+```
 
 Luego abrimos el HTML en nuestro navegador, y dentro de las dev tools nos ubicamos en la ___pestaña consola___, podemos ver como se imprime el mensaje que coloquemos dentro de ese ___console.log___
 
 Podriamos hacer algo un poco más complejo, como una suma e imprimir en pantalla el resultado con un texto:
 
-    <script>
-        const suma = 356 + 854
-        console.log('la suma es: ', suma)
-    </script>
+```html
+<script>
+    const suma = 356 + 854
+    console.log('la suma es: ', suma)
+</script>
+```
 
 O ir más lejos, hacer la suma e imprimir el resultado en nuestro HTML:
 
-    <script>
-        const suma = 356 + 854
-        const texto = 'la suma es: ' + suma
+```html
+<script>
+    const suma = 356 + 854
+    const texto = 'la suma es: ' + suma
 
-        document.write(texto)
-    </script>
+    document.write(texto)
+</script>
+```
 
 En solo unas líneas podemos hacer una operación que impacte en el navegador. Esto es Javascript, un lenguaje de programación muy fácil de empezar a usar, versatil y potente.
 

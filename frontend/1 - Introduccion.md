@@ -19,6 +19,5 @@ La programación es (según wikipedia):
 Una definición un poco confusa, pero que despues de leerla un par de veces (en mi caso, seguramente vos lo entendiste más rápido que yo) se empiezan a identificar ciertos puntos.
 Aunque estos puntos terminan hablando de lo mismo,
 
-``` Tomar algo y ordenarlo para crear o hacer funcionar
- otra cosa```
+``` Tomar algo y ordenarlo para crear o hacer funcionar otra cosa```
 
