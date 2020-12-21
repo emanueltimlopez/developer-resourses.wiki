@@ -34,7 +34,12 @@ Las lecturas están divididas por semana pero podés seguirlas a tu ritmo.
 
   Semana 6:
 
-  [Javascript](https://github.com/emanueltimlopez/developer-resourses/wiki/16---Javascript) --Funciones [TODO]
+  [Javascript](https://github.com/emanueltimlopez/developer-resourses/wiki/16---Javascript)
+
+  Semana 7:
+
+  [Funciones](https://github.com/emanueltimlopez/developer-resourses/wiki/17---Funciones)
+  [Actividad](https://github.com/emanueltimlopez/developer-resourses/wiki/18---Actividad---Javascript)
 
 ---
 ## Backend
