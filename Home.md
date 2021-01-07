@@ -2,8 +2,6 @@ Bienvenido a este __Bootcamp__ donde vas a encontrar diferentes lecturas y recur
 
 Las lecturas están divididas por semana pero podés seguirlas a tu ritmo.
 
-## Frontend
-
   Semana 1:
 
   [Introducción](https://github.com/emanueltimlopez/developer-resourses/wiki/1---Introduccion) -- [No Code](https://github.com/emanueltimlopez/developer-resourses/wiki/2---No-Code) -- [Actividad](https://github.com/emanueltimlopez/developer-resourses/wiki/3---Actividad---No-Code)
@@ -41,6 +39,7 @@ Las lecturas están divididas por semana pero podés seguirlas a tu ritmo.
   [Funciones](https://github.com/emanueltimlopez/developer-resourses/wiki/17---Funciones)
   [Actividad](https://github.com/emanueltimlopez/developer-resourses/wiki/18---Actividad---Javascript)
 
----
-## Backend
-___Pronto___
+  Semana 8:
+
+  [Stack tecnológico](https://github.com/emanueltimlopez/developer-resourses/wiki/19-Stack-Tecnol%C3%B3gico)
+
